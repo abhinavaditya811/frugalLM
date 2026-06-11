@@ -1,0 +1,9 @@
+# Service surface
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+
+# Provider SDKs — lazy-imported in providers.py. The service runs end-to-end with
+# zero keys via mocks (DESIGN §6), so these are only needed to hit live APIs.
+anthropic>=0.40        # Claude (premium tier)
+openai>=1.30           # DeepSeek via its OpenAI-compatible endpoint (cheap tier)
